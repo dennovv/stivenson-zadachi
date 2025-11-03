@@ -71,7 +71,7 @@ def is_leap_year(year):
 
 
 def main():
-    day = int(input('Введите день: '))
+    day = int(input('Введите первый день: '))
     month = int(input('Введите месяц: '))
     year = int(input('Введите год: '))
     ordinal_day = ordinalDate(day, month, year)
